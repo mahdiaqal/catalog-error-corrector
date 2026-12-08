@@ -1,0 +1,13 @@
+{
+  "fields": [
+    {"name": "COLOR", "options": ["red", "blue", "green"]},
+    {"name": "SHAPE", "options": ["circle", "square", "triangle"]},
+    {"name": "MATERIAL", "options": ["wood", "glass", "clay"]},
+    {"name": "FINISH", "options": ["matte", "glossy", "satin"]}
+  ],
+  "entries": {
+    "EMBER": "A red circle made from wood, with a matte finish.",
+    "TIDE": "A blue square made from glass, with a glossy finish.",
+    "FERN": "A green triangle made from clay, with a satin finish."
+  }
+}
