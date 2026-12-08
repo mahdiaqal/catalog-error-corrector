@@ -1,0 +1,113 @@
+{
+  "network": "StudioNet",
+  "source_commit": "c43dd382e38c83adf9399e2385d724c3c5124374",
+  "transactions": [
+    {
+      "step": "deploy",
+      "signer": "0x3576080537cB40Fbb4B3166237EE97bA74dfA663",
+      "nonce": "0x0",
+      "functionName": "deploy",
+      "args": [
+        "mahdiaqal/catalog-error-corrector/c43dd382e38c83adf9399e2385d724c3c5124374/fixtures/catalog.json",
+        "504fc0290a39739247a7cc291388174668704e7733e6d11b68af11af10f2cfe9"
+      ],
+      "fee_wei": "78852000002588",
+      "raw_send_started": true,
+      "hash": "0xc8d8b60b6c03b072be30407b6e06372b9826887bda9133cc5ea32f09840d00b3",
+      "receipt": {
+        "hash": "0xc8d8b60b6c03b072be30407b6e06372b9826887bda9133cc5ea32f09840d00b3",
+        "address": "0x0581D3244188E3EA66464f2b9Cb490DccD7B23c3",
+        "status": "FINALIZED",
+        "execution": "SUCCESS",
+        "consensus": "MAJORITY_AGREE",
+        "leader_only": false,
+        "initial_validators": 5,
+        "agree_votes": 4,
+        "validator_execution_seen": true
+      }
+    },
+    {
+      "step": "compile",
+      "signer": "0x3576080537cB40Fbb4B3166237EE97bA74dfA663",
+      "nonce": "0x1",
+      "functionName": "compile",
+      "args": [],
+      "fee_wei": "78852000002588",
+      "raw_send_started": true,
+      "hash": "0x0cc287d40bda48fdcb3b24b14b9b20ddb0a7292d15df7df551ba60e9dc036342",
+      "receipt": {
+        "hash": "0x0cc287d40bda48fdcb3b24b14b9b20ddb0a7292d15df7df551ba60e9dc036342",
+        "address": "0x0581D3244188E3EA66464f2b9Cb490DccD7B23c3",
+        "status": "FINALIZED",
+        "execution": "SUCCESS",
+        "consensus": "MAJORITY_AGREE",
+        "leader_only": false,
+        "initial_validators": 5,
+        "agree_votes": 3,
+        "validator_execution_seen": true
+      }
+    }
+  ],
+  "test_faucets": [
+    {
+      "address": "0x3576080537cB40Fbb4B3166237EE97bA74dfA663",
+      "verified_balance_wei": "10000000000000000"
+    }
+  ],
+  "address": "0x0581D3244188E3EA66464f2b9Cb490DccD7B23c3",
+  "source": {
+    "address": "0x0581D3244188E3EA66464f2b9Cb490DccD7B23c3",
+    "source_match": true,
+    "sha256": "ab65d66d947516258017c961c383b6c33ed89249621eeca4eb0824d50b45a282"
+  },
+  "audit": {
+    "model": {
+      "closest_pair": [
+        "EMBER",
+        "FERN"
+      ],
+      "minimum_distance": 4,
+      "sha256": "504fc0290a39739247a7cc291388174668704e7733e6d11b68af11af10f2cfe9",
+      "signatures": {
+        "EMBER": "0000",
+        "FERN": "2222",
+        "TIDE": "1111"
+      },
+      "source": "{\n  \"fields\": [\n    {\"name\": \"COLOR\", \"options\": [\"red\", \"blue\", \"green\"]},\n    {\"name\": \"SHAPE\", \"options\": [\"circle\", \"square\", \"triangle\"]},\n    {\"name\": \"MATERIAL\", \"options\": [\"wood\", \"glass\", \"clay\"]},\n    {\"name\": \"FINISH\", \"options\": [\"matte\", \"glossy\", \"satin\"]}\n  ],\n  \"entries\": {\n    \"EMBER\": \"A red circle made from wood, with a matte finish.\",\n    \"TIDE\": \"A blue square made from glass, with a glossy finish.\",\n    \"FERN\": \"A green triangle made from clay, with a satin finish.\"\n  }\n}\n",
+      "status": "READY",
+      "url": "https://raw.githubusercontent.com/mahdiaqal/catalog-error-corrector/c43dd382e38c83adf9399e2385d724c3c5124374/fixtures/catalog.json",
+      "width": 4
+    },
+    "readings": {
+      "10?0": {
+        "entry": "EMBER",
+        "erasures": 1,
+        "errors": 1,
+        "nearest": [
+          "EMBER"
+        ],
+        "status": "CORRECTED"
+      },
+      "0011": {
+        "entry": null,
+        "erasures": 0,
+        "errors": 2,
+        "nearest": [
+          "EMBER",
+          "TIDE"
+        ],
+        "status": "TIED"
+      },
+      "0120": {
+        "entry": null,
+        "erasures": 0,
+        "errors": 2,
+        "nearest": [
+          "EMBER"
+        ],
+        "status": "OUTSIDE_BOUND"
+      }
+    }
+  },
+  "verified": true
+}

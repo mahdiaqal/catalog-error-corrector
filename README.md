@@ -7,3 +7,5 @@ Anyone can call `compile()`. The leader and validators independently retrieve th
 `get_catalog()` returns the source, signatures, minimum Hamming distance and a pair attaining it. `decode(reading)` accepts symbols `0`, `1`, `2` and erasures marked `?`. It returns an item only when twice the known disagreements plus the number of erasures is strictly below the codebook's minimum distance. Ties and readings outside that bound withhold an answer. The guarantee uses the catalog signatures and this bounded error model.
 
 Run `pip install -r requirements-dev.txt`, `genvm-lint check contracts/CatalogErrorCorrector.py`, and `python -m pytest tests -q`.
+
+[StudioNet verification](LIVE_PROOFS.md) · [Submission text](SUBMISSION.md)
